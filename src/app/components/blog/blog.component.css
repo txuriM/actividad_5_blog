@@ -1,0 +1,52 @@
+.blog{
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.form{
+    padding: 5px;
+    display: block;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+
+    div.form{
+        width: 40%;
+    }
+
+    div.content{
+        width: 60%;
+    }
+}
+
+@media (width>900px){
+    .flex{
+
+    div.form{
+        width: 40%;
+        padding: 0px 10px;
+    }
+
+    div.content{
+        width: 60%;
+        padding: 0px 10px;
+    }
+}
+
+}
+
+.new{
+    border: 2px solid royalblue;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px;
+}
+
+.btn{
+    margin-bottom: 20px;
+    background-color: cadetblue;
+    font-family: var(--primary-font);
+    color: brown;
+}
