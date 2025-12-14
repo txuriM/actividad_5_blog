@@ -1,5 +1,5 @@
 /* You can add global styles to this file, and also import other style files */
-@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap');
 
 * {
     margin: 0;
@@ -7,7 +7,7 @@
     box-sizing: border-box;
 }
 
-:root {
+root {
     --primary-font: "Pacifico", cursive;
 }
 
@@ -19,4 +19,12 @@ img{
     width: 100%;
     height: auto;
     display: block;
+}
+
+.new{
+    border: 2px solid royalblue;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px;
+    margin-bottom: px;
 }
